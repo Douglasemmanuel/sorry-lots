@@ -181,7 +181,7 @@ export default function Page() {
                 )}
               </div>
             ) : (
-              <button onClick={() => setShowGallery(true)} className={button}>Add a video</button>
+              <button onClick={() => setShowGallery(true)} className={button}>see our little memeories</button>
             )}
             {video.url && (
               <button onClick={() => setShowGallery(true)} className={`${button} mt-3 print:hidden`}>Choose another</button>
